@@ -19,7 +19,7 @@ A curated list of community projects, ports, remakes, mods, and private servers 
 - **[OpenLara](https://github.com/XProger/OpenLara)** - Open-source Tomb Raider engine
 - **[Space Cadet Pinball](https://github.com/k4zmu2a/SpaceCadetPinball)** - Decompilation of 3D Pinball for Windows
 - **[Skate 3 Recomp](https://github.com/mchughalex/skate3recomp)** - Recompilation of Skate 3 for Windows
-- **[Keypad Era](https://github.com/xianliflc/java_port_games)** - Godot ports of old J2ME games, with fixes, new content and planned translations
+- **[Keypad Era](https://github.com/xianliflc/java_port_games)** - Godot ports of old J2ME games, with HD remasters, fixes, new content and planned translations
 
 ## Multiplayer Mods  
 - **[THUG Pro](https://thugpro.com/)** - Tony Hawk’s Underground 2 mod
